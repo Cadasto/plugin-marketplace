@@ -11,6 +11,8 @@ Versions here track the **catalog**, not the plugins it lists; see [docs/version
 
 ## [Unreleased]
 
+## [1.25.0] - 2026-11-29
+
 ### Changed
 - Manifest: `sdd` repinned to **v0.20.0**: `sdd-pr status --json` prints the status report's facts as JSON with a `schema_version`, and `sdd-pr board` lists every branch of the clone that has a findings file, with its passes and open counts. `docs/upgrading.md` describes the move from 0.19.x. The entry's `description` and `keywords` are unchanged. `version` and `source.ref` moved together.
 - Docs: `sources.json` pulls the `sdd` README at the new tag.

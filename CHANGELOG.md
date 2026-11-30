@@ -11,6 +11,10 @@ Versions here track the **catalog**, not the plugins it lists; see [docs/version
 
 ## [Unreleased]
 
+### Changed
+- Manifest: `sdd` repinned to **v0.21.0**: a program running the skills headlessly can ask the maintainer through `sdd-pr ask`, read the delivery's ready line, and get the review package, findings, re-review rule and reviewer roster as JSON; `references/headless.md` lists what it relies on, all opt-in. `docs/upgrading.md` describes the move from 0.20.x. The entry's `description` and `keywords` are unchanged. `version` and `source.ref` moved together.
+- Docs: `sources.json` pulls the `sdd` README at the new tag.
+
 ## [1.25.0] - 2026-11-29
 
 ### Changed

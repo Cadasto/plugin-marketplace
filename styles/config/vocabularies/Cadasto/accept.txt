@@ -48,3 +48,4 @@ citability
 [Vv]endor(ed|ing|s)?
 jsonb
 [Ll]ookups?
+[Hh]eadless(ly)?

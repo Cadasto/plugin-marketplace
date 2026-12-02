@@ -11,6 +11,10 @@ Versions here track the **catalog**, not the plugins it lists; see [docs/version
 
 ## [Unreleased]
 
+### Changed
+- Manifest: `sdd` repinned to **v0.22.0**: `/sdd-intake`, run only on request, takes one idea to a design note and draft documents and stops at the spec gate; documents can name their issue and a change set's siblings reach the reviewers; `sdd-pr status` blocks a merge while the branch adds a dependency that will not resolve once merged; a repository can opt in to keeping its backlog as GitHub issues. `docs/upgrading.md` describes the move from 0.21.x. The entry's `description` and `keywords` are unchanged. `version` and `source.ref` moved together.
+- Docs: `sources.json` pulls the `sdd` README at the new tag.
+
 ## [1.26.0] - 2026-11-30
 
 ### Changed

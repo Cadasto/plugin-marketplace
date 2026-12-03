@@ -11,6 +11,8 @@ Versions here track the **catalog**, not the plugins it lists; see [docs/version
 
 ## [Unreleased]
 
+## [1.27.1] - 2026-12-03
+
 ### Changed
 - Manifest: `sdd` repinned to **v0.22.1**, a patch: `sdd-pr board` also lists a branch that has delivery notes and no findings file yet, so a delivery stopped at its gate shows before its first review pass. The entry's `description` and `keywords` are unchanged. `version` and `source.ref` moved together.
 - Docs: `sources.json` pulls the `sdd` README at the new tag.

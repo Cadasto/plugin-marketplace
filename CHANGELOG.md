@@ -11,6 +11,14 @@ Versions here track the **catalog**, not the plugins it lists; see [docs/version
 
 ## [Unreleased]
 
+## [1.28.0] - 2026-12-07
+
+### Changed
+- Manifest: `go-coding` repinned to **v0.10.0**: `go-coding` and `go-reviewer` route dependency vulnerabilities (`govulncheck`), `go.mod` hygiene and `tool` directives; `go-idioms` adds the newer `go fix` modernizers and `//go:fix inline`; the skills follow the Google style guide `4e404ae`, gopls v0.24 and go1.27.4. The entry's `description` and `keywords` are unchanged. `version` and `source.ref` moved together.
+- Manifest: `php-coding` repinned to **v0.3.0**: a Laravel seam (`laravel.md`), PHP 8.6 hints, symbol lookups through the `LSP` tool, and library rules re-read against their changelogs up to Guzzle 8.6.2, Monolog 3.13.0, OpenTelemetry sdk 1.19.0, Slim 4.16.1 and Symfony 8.2.0. The entry's `description` and `keywords` are unchanged. `version` and `source.ref` moved together.
+- Manifest: `pgsql-coding` repinned to **v0.2.0**: PostgreSQL 19 additions are labelled `## Needs PostgreSQL 19` and its behaviour changes `## Changes on PostgreSQL 19`, a server upgrade routes to `versions.md`, and `REPACK (CONCURRENTLY)` locking is corrected; the floor stays PostgreSQL 18. The entry's `description` and `keywords` are unchanged. `version` and `source.ref` moved together.
+- Docs: `sources.json` pulls the `go-coding`, `php-coding` and `pgsql-coding` READMEs at the new tags.
+
 ## [1.27.1] - 2026-12-03
 
 ### Changed

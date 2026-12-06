@@ -49,3 +49,6 @@ citability
 jsonb
 [Ll]ookups?
 [Hh]eadless(ly)?
+gopls
+Monolog
+Symfony

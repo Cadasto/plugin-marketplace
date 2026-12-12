@@ -11,6 +11,13 @@ Versions here track the **catalog**, not the plugins it lists; see [docs/version
 
 ## [Unreleased]
 
+## [1.29.1] - 2026-12-12
+
+### Changed
+- Manifest: `go-coding` repinned to **v0.11.1**, a patch: the symbol hook stays silent where `gosym` cannot answer (a `grep` filtering piped output, a standard package's call, `func Test`, a type's method listing), and the main agent's three hints are counted apart from its subagents'. The entry's `description` and `keywords` are unchanged. `version` and `source.ref` moved together.
+- Manifest: `sdd` repinned to **v0.23.1**, a patch: `sdd-pr start` leaves a `none` code-index line out of the review brief, and a code-index command may start with `<worktree>`. The entry's `description` and `keywords` are unchanged. `version` and `source.ref` moved together.
+- Docs: `sources.json` pulls the `go-coding` and `sdd` READMEs at the new tags.
+
 ## [1.29.0] - 2026-12-12
 
 ### Changed

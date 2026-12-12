@@ -11,6 +11,13 @@ Versions here track the **catalog**, not the plugins it lists; see [docs/version
 
 ## [Unreleased]
 
+## [1.29.0] - 2026-12-12
+
+### Changed
+- Manifest: `go-coding` repinned to **v0.11.0**: `gosym` asks `gopls` about several definitions at once, adds `callers`, and is a bare command in Claude Code, subagents included; a new hook names the `gosym` call when a search asks a Go symbol question. The plugin now ships a `bin/` folder, which claude.ai and Cowork do not install. The entry's `description` and `keywords` are unchanged. `version` and `source.ref` moved together.
+- Manifest: `sdd` repinned to **v0.23.0**: the code-index line of `docs/ai-workflow.md` may name a command with `<worktree>` in it, which `sdd-pr brief` fills in and `sdd-pr start` adds to the review brief. `docs/upgrading.md` describes the move from 0.22.x. The entry's `description` and `keywords` are unchanged. `version` and `source.ref` moved together.
+- Docs: `sources.json` pulls the `go-coding` and `sdd` READMEs at the new tags.
+
 ## [1.28.0] - 2026-12-07
 
 ### Changed

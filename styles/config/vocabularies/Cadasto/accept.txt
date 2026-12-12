@@ -52,3 +52,4 @@ jsonb
 gopls
 Monolog
 Symfony
+Cowork

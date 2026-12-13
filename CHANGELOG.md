@@ -11,7 +11,11 @@ Versions here track the **catalog**, not the plugins it lists; see [docs/version
 
 ## [Unreleased]
 
+## [1.31.0] - 2026-12-13
+
 ### Changed
+- Manifest: `sdd` repinned to **v0.25.0**: archived identifiers stay reserved; `sdd-check next-id` gives the next free identifier, counting the archive page, and `/sdd-specify` assigns identifiers with it; the `archive` error no longer offers deleting the archive line, `context` on an archived id prints its archive row, and released changelog sections stop warning about the ids they cite. The entry's `description` and `keywords` are unchanged. `version` and `source.ref` moved together.
+- Docs: `sources.json` pulls the `sdd` README at the new tag.
 - Docs: shortened the landing page's plugin cards, clarified the `sdd` contract and CI checks, and added PostgreSQL to the tagline.
 - Docs: the landing page no longer shows the `openehr-assistant-dev` card; the plugin stays in the catalog and on its own page.
 

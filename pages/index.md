@@ -45,7 +45,7 @@ MIT-licensed. Every entry names a release tag, so an install is never a branch t
 :material-heart-pulse:
 
 ### openEHR Assistant
-Before it answers an openEHR question, the assistant loads the implementation guide for it from a hosted MCP server; the default install needs no server setup. It searches CKM for an archetype to reuse before it writes a new one, and it writes templates, compositions in FLAT, STRUCTURED, or CANONICAL form, and AQL.
+The assistant reads the relevant openEHR guide before answering and searches CKM for reusable archetypes. It writes templates and AQL queries and builds compositions in FLAT, STRUCTURED, and CANONICAL formats. The default install connects to the hosted MCP server.
 
 [Plugin page](plugins/openehr-assistant.md){ .md-button }
 
@@ -56,7 +56,7 @@ Before it answers an openEHR question, the assistant loads the implementation gu
 :material-hammer-wrench:
 
 ### openEHR Assistant Dev
-A maintainer plugin for the openEHR Assistant's MCP server and plugin repositories. It scaffolds guides, prompts, and MCP tools with their PHPUnit tests, detects which of the two repositories you are in, and keeps their versions compatible at release. For modelling itself, install openEHR Assistant.
+For maintainers of the openEHR Assistant and its MCP server. The skills scaffold guides and prompts and pair MCP tools with PHPUnit tests. The release workflow checks that the server and plugin versions work together.
 
 [Plugin page](plugins/openehr-assistant-dev.md){ .md-button }
 
@@ -67,7 +67,7 @@ A maintainer plugin for the openEHR Assistant's MCP server and plugin repositori
 :material-language-go:
 
 ### Go coding standards
-Formatting and vetting stay with `gofmt`, `go vet`, and `golangci-lint`. The skills cover the calls those tools cannot make, such as error wrapping, goroutine lifetimes, tests, and package layout, and cite the source of each rule. A hook formats each Go file the assistant edits, and a report-only agent reviews what the linters miss.
+The skills cite Go guidance on wrapping errors, managing goroutines, writing tests, and laying out packages. After each assistant edit, a hook formats the Go file with `gofumpt` or `gofmt`. The reviewer flags issues that `go vet` and `golangci-lint` can miss.
 
 [Plugin page](plugins/go-coding.md){ .md-button }
 
@@ -78,7 +78,7 @@ Formatting and vetting stay with `gofmt`, `go vet`, and `golangci-lint`. The ski
 :material-code-tags:
 
 ### PHP coding standards
-Holds the PHP 8.4 rules that a clean php-cs-fixer and PHPStan level 8 run can still miss: types, exceptions, PHPUnit, security, and libraries such as Guzzle, Monolog, and Slim. At session start it names the library references that match your `composer.json`, and a report-only agent reviews the diff.
+The PHP 8.4 reviewer checks types, exceptions, and API compatibility alongside php-cs-fixer and PHPStan level 8. At session start, the plugin reads `composer.json` and lists guides for libraries you use, such as Guzzle or Slim.
 
 [Plugin page](plugins/php-coding.md){ .md-button }
 
@@ -89,7 +89,7 @@ Holds the PHP 8.4 rules that a clean php-cs-fixer and PHPStan level 8 run can st
 :material-database:
 
 ### PostgreSQL coding standards
-Proposes no index or rewrite without a query plan, and checks a migration with squawk for a lock on a live table. Covers queries, jsonb, schema, and indexing on PostgreSQL 18, in `.sql` files and in Go (pgx) or PHP (PDO) code. A plan analyst reads a long `EXPLAIN` and points at the node where the row estimate goes wrong.
+For PostgreSQL 18 queries, schema changes, and migrations, including SQL in Go (pgx) and PHP (PDO). The skills ask for a query plan before suggesting an index or rewrite and use squawk to flag risky locks. The plan analyst finds where `EXPLAIN` row estimates go wrong.
 
 [Plugin page](plugins/pgsql-coding.md){ .md-button }
 
@@ -100,7 +100,7 @@ Proposes no index or rewrite without a query plan, and checks a migration with s
 :material-file-document-check-outline:
 
 ### Spec-driven development
-Keeps a versioned specification as the contract your code is measured against, in any language. Requirements, RFC-2119 specifications, and ADRs carry stable identifiers, and `sdd-check` traces each one to code and tests and fails the build on drift. The skills write those documents and take a change from requirement to a reviewed pull request.
+Keep a versioned specification as the contract for your code. In the formal profile, stable IDs link requirements to spec sections, code, and tests. `sdd-check` fails CI when required evidence is missing. The skills take changes from requirement to reviewed pull request.
 
 [Plugin page](plugins/sdd.md){ .md-button }
 
@@ -111,7 +111,7 @@ Keeps a versioned specification as the contract your code is measured against, i
 :material-text-box-edit-outline:
 
 ### Docs editing
-For docs an assistant writes or edits. It refuses to invent a statistic, testimonial, or superlative, and its editing skills replace one they find with the mechanism behind the claim. Skills cover technical writing, copy editing, AI-tell removal, marketing copy, and SEO; once Vale is set up, a hook reports its alerts after each Markdown edit.
+The skills cover technical writing, copy editing, marketing copy, and SEO. They cut stock phrasing and replace unsupported claims with descriptions of how the product works. Once Vale is configured, a hook reports alerts after each Markdown edit.
 
 [Plugin page](plugins/docs-editing.md){ .md-button }
 

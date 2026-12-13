@@ -100,7 +100,7 @@ Queries, jsonb, schema, indexing, and safe migrations for PostgreSQL 18. Each sk
 :material-file-document-check-outline:
 
 ### Spec-driven development
-`sdd-check` follows the chain from requirement to specification, ADR, code, and test in both directions, and fails the build on drift. The delivery pipeline runs on the same documents.
+`sdd-check` follows the chain from requirement to specification, ADR, code, and test in both directions, and fails the build on drift. The delivery pipeline runs on the same documents. A tidy pass archives retired requirements and ADRs and shortens the rest, and lists every rule a commit changed.
 
 [Plugin page](plugins/sdd.md){ .md-button }
 

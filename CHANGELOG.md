@@ -11,6 +11,13 @@ Versions here track the **catalog**, not the plugins it lists; see [docs/version
 
 ## [Unreleased]
 
+## [1.30.0] - 2026-12-13
+
+### Changed
+- Manifest: `sdd` repinned to **v0.24.0**: `/sdd-scaffold --tidy` moves retired requirements and withdrawn ADRs to one archive page and compacts the normative documents, with `sdd-check rules-diff` listing every rule a commit changed; the gate gains the `archive` and `citations` families; skills keep their main path in `SKILL.md` and rarer modes in skill-local references. `docs/upgrading.md` describes the move from 0.23.x. The entry's `description` and `keywords` are unchanged. `version` and `source.ref` moved together.
+- Docs: `sources.json` pulls the `sdd` README at the new tag.
+- Docs: the plugin choice page gives `sdd`'s gate its Python 3.11 floor and says what still works without Python or a forge CLI; the landing page's `sdd` card names the tidy pass.
+
 ## [1.29.1] - 2026-12-12
 
 ### Changed

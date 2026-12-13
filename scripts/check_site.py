@@ -28,6 +28,10 @@ WOFF_DIR = SITE / "assets" / "external" / "fonts.gstatic.com"
 NAV_LINE = re.compile(r"^\s*-\s+.*:\s*([A-Za-z0-9_./-]+)\.md\s*$")
 SITE_URL_LINE = re.compile(r"^site_url:\s*(\S+)\s*$")
 
+# Plugins the landing page leaves out on purpose: still in the catalog, the
+# choose page and their own plugin page, but not advertised as a card.
+LANDING_UNLISTED = {"openehr-assistant-dev"}
+
 
 def fail(message: str) -> None:
     print(f"docs-check: {message}", file=sys.stderr)
@@ -135,7 +139,8 @@ def main() -> int:
     by_source = {source["name"]: source for source in sources}
     for name in names:
         require(name in choose, f"choose page does not mention {name}")
-        require(name in index, f"landing page does not mention {name}")
+        if name not in LANDING_UNLISTED:
+            require(name in index, f"landing page does not mention {name}")
         page = read(SITE / "plugins" / name / "index.html")
         source = by_source[name]
         marker = f"Fetched from {source['repo']}@{source['ref']}:{source['path']}"

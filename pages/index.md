@@ -1,7 +1,7 @@
 ---
 title: Cadasto plugins for Claude Code and Cursor
 description: >-
-  Seven plugins for Claude Code and Cursor, each pinned to a release tag:
+  Plugins for Claude Code and Cursor, each pinned to a release tag:
   openEHR modelling, spec-driven development, Go, PHP and PostgreSQL
   standards, and documentation. Add the marketplace once, then install by name.
 hide:
@@ -48,17 +48,6 @@ MIT-licensed. Every entry names a release tag, so an install is never a branch t
 The assistant reads the relevant openEHR guide before answering and searches CKM for reusable archetypes. It writes templates and AQL queries and builds compositions in FLAT, STRUCTURED, and CANONICAL formats. The default install connects to the hosted MCP server.
 
 [Plugin page](plugins/openehr-assistant.md){ .md-button }
-
-</div>
-
-<div class="feature-card" markdown="1">
-
-:material-hammer-wrench:
-
-### openEHR Assistant Dev
-For maintainers of the openEHR Assistant and its MCP server. The skills scaffold guides and prompts and pair MCP tools with PHPUnit tests. The release workflow checks that the server and plugin versions work together.
-
-[Plugin page](plugins/openehr-assistant-dev.md){ .md-button }
 
 </div>
 

@@ -13,6 +13,7 @@ Versions here track the **catalog**, not the plugins it lists; see [docs/version
 
 ### Changed
 - Docs: shortened the landing page's plugin cards, clarified the `sdd` contract and CI checks, and added PostgreSQL to the tagline.
+- Docs: the landing page no longer shows the `openehr-assistant-dev` card; the plugin stays in the catalog and on its own page.
 
 ## [1.30.0] - 2026-12-13
 

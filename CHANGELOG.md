@@ -11,6 +11,12 @@ Versions here track the **catalog**, not the plugins it lists; see [docs/version
 
 ## [Unreleased]
 
+## [1.32.0] - 2026-12-13
+
+### Changed
+- Manifest: `sdd` repinned to **v0.26.0**: `sdd-check context <SPEC> §<N>` prints one cited section of a specification, or one named part of it, and a section over 16,000 characters answers with its lead text and an outline of its parts; `context <REQ>` follows the same rule, with `--full` printing the section whole. The entry's `description` and `keywords` are unchanged. `version` and `source.ref` moved together.
+- Docs: `sources.json` pulls the `sdd` README at the new tag.
+
 ## [1.31.0] - 2026-12-13
 
 ### Changed

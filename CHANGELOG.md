@@ -11,6 +11,9 @@ Versions here track the **catalog**, not the plugins it lists; see [docs/version
 
 ## [Unreleased]
 
+### Changed
+- Docs: the landing page's plugin cards say what each plugin does and how, from its pinned README; the `sdd` card leads with the specification as the contract and drops the tidy pass, and the tagline names PostgreSQL.
+
 ## [1.30.0] - 2026-12-13
 
 ### Changed
